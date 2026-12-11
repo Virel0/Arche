@@ -1,0 +1,3 @@
+# Tests may force-unwrap: a nil there should fail the test loudly.
+disabled_rules:
+  - force_unwrapping

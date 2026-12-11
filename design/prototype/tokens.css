@@ -1,0 +1,92 @@
+/* Arche design tokens.
+   Chrome follows the Melete family (Aoide, Mneme): dark first, the system font for controls,
+   the artwork's own colour as the accent. Reading surfaces have their own themes. */
+
+:root {
+  /* App chrome (dark first, like Aoide's AppBackground dark #0B0B10) */
+  --bg: #0b0b10;
+  --surface: #17171e;
+  --surface-2: #22222b;
+  --line: #2e2e39;
+  --text: #ecebe7;
+  --muted: #a4a2ad;
+  /* Fallback accent, lamplight brass; replaced per book by its cover's colour (as Aoide does
+     with ArtworkColor). Chosen warm because reading happens at night under a lamp. */
+  --accent: #d9b26f;
+  --on-accent: #17130b;
+  --danger: #ff8a7a;
+  /* Scrims and hairlines over artwork and pages */
+  --scrim: rgb(0 0 0 / 0.72);
+  --scrim-light: rgb(0 0 0 / 0.4);
+  --bar: rgb(11 11 16 / 0.92);
+  --hairline: rgb(255 255 255 / 0.08);
+  --hairline-strong: rgb(255 255 255 / 0.35);
+  --page-placeholder: #0a0a0a;
+
+  /* contrast: --text on --bg */
+  /* contrast: --muted on --bg */
+  /* contrast: --muted on --surface */
+  /* contrast: --accent on --bg */
+  /* contrast: --on-accent on --accent */
+  /* contrast: --danger on --surface */
+
+  /* Reading surfaces. Paper is warm because a sepia page has less glare in lamplight, not as
+     a style. Night is true black for OLED and keeps text off pure white. */
+  --paper-bg: #f3ecdf;
+  --paper-text: #2b2620;
+  --paper-muted: #6b6153;
+  --day-bg: #fbfbf9;
+  --day-text: #1c1c1e;
+  --day-muted: #5f5f66;
+  --dusk-bg: #2a2826;
+  --dusk-text: #dcd6ca;
+  --dusk-muted: #a39d92;
+  --night-bg: #000000;
+  --night-text: #bdb8ae;
+  --night-muted: #85817a;
+  /* contrast: --paper-text on --paper-bg */
+  /* contrast: --paper-muted on --paper-bg */
+  /* contrast: --day-text on --day-bg */
+  /* contrast: --day-muted on --day-bg */
+  /* contrast: --dusk-text on --dusk-bg */
+  /* contrast: --dusk-muted on --dusk-bg */
+  /* contrast: --night-text on --night-bg */
+  /* contrast: --night-muted on --night-bg */
+
+  /* Atmosphere: very low-saturation tints laid over the night surface, per mood */
+  --mood-calm: #12100c;
+  --mood-warm: #160f08;
+  --mood-tense: #070910;
+  --mood-dark: #030304;
+
+  /* Type. Controls use the system font, as a native iOS app does. Reading uses Charter
+     (free licence, ships on Apple devices) so the page reads as a book, not an app. */
+  --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --font-read: "Charter", "Iowan Old Style", "Georgia", serif;
+  --step--1: 0.75rem;   /* 12 */
+  --step-0: 0.875rem;   /* 14 */
+  --step-1: 1rem;       /* 16 */
+  --step-2: 1.25rem;    /* 20 */
+  --step-3: 1.75rem;    /* 28 */
+  --step-4: 2.5rem;     /* 40 */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --radius-cover: 6px;
+  --radius-sheet: 14px;
+  --radius-pill: 999px;
+  --shadow-cover: 0 8px 24px rgb(0 0 0 / 0.45);
+  --shadow-sheet: 0 -12px 40px rgb(0 0 0 / 0.5);
+
+  /* Motion: slow and deliberate inside the story, quick for controls */
+  --ease-story: cubic-bezier(0.45, 0, 0.2, 1);
+  --t-story: 700ms;
+  --t-ui: 180ms;
+}

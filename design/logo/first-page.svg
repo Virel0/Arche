@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Arche, first page</title>
+  <rect width="1024" height="1024" fill="#0B0B10"/>
+  <!-- An open book from above: the left page still in shadow, the first page lit. -->
+  <polygon points="196,316 496,352 496,772 196,736" fill="#22222B"/>
+  <polygon points="528,352 828,316 828,736 528,772" fill="#D9B26F"/>
+  <g stroke="#17130B" stroke-width="16" stroke-linecap="round">
+    <line x1="584" y1="440" x2="772" y2="418"/>
+    <line x1="584" y1="500" x2="772" y2="478"/>
+    <line x1="584" y1="560" x2="700" y2="546"/>
+  </g>
+</svg>

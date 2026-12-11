@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Arche, arch at dawn</title>
+  <rect width="1024" height="1024" fill="#0B0B10"/>
+  <!-- A doorway into the story; the sun just clearing the horizon: arche, the beginning.
+       Scaled to about two thirds of the icon's height and centred, as app icons are drawn. -->
+  <g transform="translate(512 512) scale(1.27) translate(-512 -552)">
+  <clipPath id="door"><path d="M 336 800 V 480 A 176 176 0 0 1 688 480 V 800 Z"/></clipPath>
+  <g clip-path="url(#door)">
+    <rect x="300" y="300" width="424" height="520" fill="#17171E"/>
+    <circle cx="512" cy="800" r="118" fill="#D9B26F"/>
+  </g>
+  <path d="M 336 800 V 480 A 176 176 0 0 1 688 480 V 800" fill="none" stroke="#D9B26F" stroke-width="44" stroke-linejoin="round"/>
+  <line x1="300" y1="800" x2="724" y2="800" stroke="#D9B26F" stroke-width="44" stroke-linecap="round"/>
+  </g>
+</svg>

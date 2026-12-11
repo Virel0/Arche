@@ -1,0 +1,31 @@
+# Images and text taken from books on disk by design/tools/prepare.py.
+# Never commit them: they are copyrighted.
+design/media/
+*.cbz
+*.cbr
+*.cb7
+*.epub
+*.pdf
+*.m4b
+*.zip
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+
+# Editor and tooling state
+.claude/

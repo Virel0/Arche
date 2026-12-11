@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in Arche doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please leave out anything private: your server's address, usernames and tokens. Screenshots of copyrighted pages are fine to describe but please don't attach them. A security problem goes through private reporting instead (see SECURITY.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a book
+        2. Turn on Line Guide
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit you built
+      description: "`git rev-parse --short HEAD` in your checkout."
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: "iPad A16, iOS 26.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where it happens
+      multiple: true
+      options:
+        - Library
+        - Book reader
+        - Manga reader (Pages, Panels or Strip)
+        - Read aloud or the Lock Screen
+        - Ambient sound or haptics
+  - type: input
+    id: melete
+    attributes:
+      label: Melete version
+      placeholder: "Melete 0.1.0"

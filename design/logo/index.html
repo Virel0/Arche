@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arche logo directions</title>
+<style>
+  :root { --bg: #0B0B10; --surface: #17171E; --line: #2E2E39; --text: #ECEBE7; --muted: #A4A2AD; --accent: #D9B26F; }
+  /* contrast: --text on --bg 16.4:1; --muted on --bg 7.6:1 */
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p.lead { color: var(--muted); margin: 0 0 32px; max-width: 65ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  .big { width: 100%; aspect-ratio: 1; border-radius: 22%; display: block; }
+  h2 { font-size: 20px; margin: 16px 0 4px; }
+  section p { color: var(--muted); margin: 0 0 16px; }
+  .sizes { display: flex; align-items: end; gap: 16px; }
+  .sizes img { border-radius: 22%; }
+  .light { background: #F2EEE6; padding: 12px; border-radius: 12px; display: flex; gap: 12px; align-items: end; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Arche: three logo directions</h1>
+  <p class="lead">Drafts in the app's own colours, night ink and gold. Each is shown as an app icon, at home-screen and settings sizes, and on a light background. Pick one to refine, mix two, or bring your own.</p>
+  <div class="grid">
+    <section>
+      <img class="big" src="first-page.svg" alt="Open book seen from above, the right page lit gold">
+      <h2>First page</h2>
+      <p>An open book with the first page lit: Arche means beginning. Reads as a reader at any size.</p>
+      <div class="sizes"><img src="first-page.svg" width="60" height="60" alt=""><img src="first-page.svg" width="29" height="29" alt=""></div>
+    </section>
+    <section>
+      <img class="big" src="arch.svg" alt="Gold arch with the sun rising inside it">
+      <h2>Arch at dawn</h2>
+      <p>A doorway into the story, with the sun just rising. Plays on the name's sound and its meaning.</p>
+      <div class="sizes"><img src="arch.svg" width="60" height="60" alt=""><img src="arch.svg" width="29" height="29" alt=""></div>
+    </section>
+    <section>
+      <img class="big" src="initial.svg" alt="A serif capital A in a gold frame">
+      <h2>Illuminated initial</h2>
+      <p>The chapter's drop cap, framed like a manga panel: books and manga in one mark.</p>
+      <div class="sizes"><img src="initial.svg" width="60" height="60" alt=""><img src="initial.svg" width="29" height="29" alt=""></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>

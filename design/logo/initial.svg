@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Arche, illuminated initial</title>
+  <rect width="1024" height="1024" fill="#0B0B10"/>
+  <!-- A drop-cap A, like the first letter of a chapter, framed like a manga panel. -->
+  <rect x="232" y="232" width="560" height="560" fill="none" stroke="#D9B26F" stroke-width="18"/>
+  <line x1="232" y1="672" x2="792" y2="672" stroke="#D9B26F" stroke-width="18"/>
+  <text x="512" y="628" text-anchor="middle" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-weight="700" font-size="440" fill="#ECEBE7">A</text>
+</svg>
